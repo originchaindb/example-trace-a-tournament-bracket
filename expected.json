@@ -1,0 +1,20 @@
+[
+  [
+    {
+      "id": "GameC"
+    },
+    {
+      "id": "Semi"
+    }
+  ],
+  [
+    {
+      "a.id": "GameA",
+      "b.parent": "Final"
+    },
+    {
+      "a.id": "GameB",
+      "b.parent": "Final"
+    }
+  ]
+]
