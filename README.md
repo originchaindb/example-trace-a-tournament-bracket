@@ -1,6 +1,6 @@
 # Trace a tournament bracket
 
-**Sports tournaments** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3408) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#trace-a-tournament-bracket)
+**Sports tournaments** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3408)
 
 **Who is two wins away from the final round?** A tournament app should show how rounds feed into one another. A bracket lets us follow the route without predicting any winner.
 
